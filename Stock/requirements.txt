@@ -1,0 +1,8 @@
+pykrx>=1.0.45
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+tqdm>=4.65.0
+arch>=7.0.0
+openpyxl>=3.1.0
+FinanceDataReader>=0.9.0
